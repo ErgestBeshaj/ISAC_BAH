@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor / OS
+.DS_Store
+.vscode/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Generated radar outputs (regenerate by running the demos / make_pptx)
+*.png
+*.gif
+*.pptx
+
+# Copyrighted reference paper — not redistributed (see README for citation)
+*.pdf

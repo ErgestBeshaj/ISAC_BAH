@@ -1,0 +1,31 @@
+[project]
+name = "ofdm-radar"
+version = "0.1.0"
+description = "OFDM-based radar sensing with 5G CSI-RS via Sionna"
+requires-python = ">=3.10,<3.13"
+
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "sionna>=1.0",
+    "tensorflow>=2.15",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ipython",
+    "jupyter",
+    "pytest",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["ofdm_radar", "ofdm_radar.algorithms"]
+# sionna_csirs_radar is a top-level importable module (the Sionna 5G CSI-RS
+# simulator used by the demos). The demo scripts themselves live in demos/
+# and are run directly, not imported.
+py-modules = ["sionna_csirs_radar"]
